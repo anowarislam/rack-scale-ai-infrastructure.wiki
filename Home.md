@@ -1,5 +1,7 @@
 # Rack-scale AI infrastructure
 
+**Read the current [course website on GitHub Pages](https://anowarislam.github.io/rack-scale-ai-infrastructure/).** The website is the primary reading edition, with search, chapter navigation, and a mobile layout. This wiki preserves the earlier publication.
+
 Learn how CPUs, GPUs, memory, networks, storage, workload platforms, and fleet operations fit together. Start with **theory, worked examples, and reasoned answers**; use practical exercises to test your explanations.
 
 Begin with [the learning guide](https://github.com/anowarislam/rack-scale-ai-infrastructure/wiki/Learning-Guide), then [the fundamentals bridge](https://github.com/anowarislam/rack-scale-ai-infrastructure/wiki/00-Fundamentals-Bridge) and [month 1](https://github.com/anowarislam/rack-scale-ai-infrastructure/wiki/01-System-Map). The course has 24 scheduled months and 30 teaching chapters, including the bridge and both platform tracks. Select one primary platform and one specialty. The calendar is a pacing guide; progress depends on demonstrated understanding.
